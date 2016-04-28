@@ -1,4 +1,6 @@
-This guide gives a detailed explanation on how to build yourself a Breakpad server.
+This guide gives a detailed explanation of how to build yourself a Breakpad server.
+
+## Instructions
 
 1. Sign up or log in to your [OpenShift](https://www.openshift.com/) account.
 2. Create a new Node.js (Latest) application module. Node.js 0.10 option seems to work as well.
