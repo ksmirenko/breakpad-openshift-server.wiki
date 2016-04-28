@@ -1,5 +1,3 @@
-## Deploying on OpenShift
-
 This guide gives a detailed explanation on how to build yourself a Breakpad server.
 
 1. Sign up or log in to your [OpenShift](https://www.openshift.com/) account.
