@@ -1,0 +1,5 @@
+# Welcome to the Breakpad OpenShift Server wiki!
+
+This project is a minimalistic server for [Google Breakpad](https://chromium.googlesource.com/breakpad/breakpad). It collects minidumps and symbol files from applications that use Breakpad, and shows crash reports in human-readable form via a web interface. The server is meant to be deployed on [RedHat OpenShift platform](https://www.openshift.com/), but it may easily be deployed anywhere else.
+
+Breakpad OpenShift Server is a [fork](https://github.com/mickem/Caliper) of a [fork](https://github.com/rrohrer/Caliper) of the [Mini Breakpad Server](https://github.com/electron/mini-breakpad-server) project. The latter is currently unmaintained, but you might want to check out [the project](https://github.com/mickem/Caliper) from which Breakpad OpenShift Server was directly forked, as there isn't much difference.
